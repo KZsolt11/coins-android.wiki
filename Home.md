@@ -1,1 +1,1 @@
-Welcome to the Kovács Zsolt coins-android wiki!
+Buzi vagy ádám
